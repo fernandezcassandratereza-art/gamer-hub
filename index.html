@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GamerHub | ML & CODM Community</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-gamepad"></i> Gamer<span>Hub</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#stats">Stats Tracker</a></li>
+            <li><a href="#leaderboard">Leaderboard</a></li>
+            <li><a href="#news">News</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Dominate the <span class="highlight-ml">Mobile Legends</span> <br>& <span class="highlight-cod">COD Mobile</span></h1>
+            <p>Track your stats, check the latest meta, and climb the leaderboards.</p>
+            <a href="#stats" class="btn-primary">Check Stats Now</a>
+        </div>
+    </header>
+
+    <!-- Stats Tracker Section -->
+    <section id="stats" class="container">
+        <div class="section-header">
+            <h2>Player Stats Lookup</h2>
+            <p>Enter a Player ID to see their performance (Simulated)</p>
+        </div>
+        
+        <div class="search-box">
+            <select id="game-select">
+                <option value="ml">Mobile Legends</option>
+                <option value="codm">Call of Duty Mobile</option>
+            </select>
+            <input type="text" id="player-id" placeholder="Enter Player ID (e.g., 12345678)">
+            <button onclick="searchPlayer()" class="btn-primary">Search</button>
+        </div>
+
+        <div id="stats-result" class="stats-card hidden">
+            <div class="player-header">
+                <img src="https://via.placeholder.com/100" id="player-avatar" alt="Avatar">
+                <div>
+                    <h3 id="player-name">Player Name</h3>
+                    <span id="player-rank">Rank: Grandmaster</span>
+                </div>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h4>Win Rate</h4>
+                    <p id="stat-wr">0%</p>
+                </div>
+                <div class="stat-item">
+                    <h4>KDA</h4>
+                    <p id="stat-kda">0.0</p>
+                </div>
+                <div class="stat-item">
+                    <h4>Total Matches</h4>
+                    <p id="stat-matches">0</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leaderboard Section -->
+    <section id="leaderboard" class="container">
+        <div class="section-header">
+            <h2>Top Players Leaderboard</h2>
+        </div>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Player</th>
+                        <th>Game</th>
+                        <th>Win Rate</th>
+                        <th>Points</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td><img src="https://via.placeholder.com/30" class="mini-avatar"> TheAlia</td>
+                        <td>MLBB</td>
+                        <td class="text-success">68.5%</td>
+                        <td>2500</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td><img src="https://via.placeholder.com/30" class="mini-avatar"> xX_Slayer_Xx</td>
+                        <td>CODM</td>
+                        <td class="text-success">72.1%</td>
+                        <td>2450</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td><img src="https://via.placeholder.com/30" class="mini-avatar"> KaguraMain</td>
+                        <td>MLBB</td>
+                        <td class="text-success">65.0%</td>
+                        <td>2300</td>
+                    </tr>
+                    <!-- Add more rows as needed -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="container">
+        <div class="section-header">
+            <h2>Latest News</h2>
+        </div>
+        <div class="news-grid">
+            <!-- News Item 1 -->
+            <div class="news-card">
+                <div class="news-img" style="background-image: url('https://via.placeholder.com/400x200/6f42c1/ffffff?text=MLBB+Update');"></div>
+                <div class="news-content">
+                    <span class="tag">Mobile Legends</span>
+                    <h3>New Hero 'Negu" Released</h3>
+                    <p>The latest mage hero brings chaotic damage to the Land of Dawn.</p>
+                    <a href="#">Read More</a>
+                </div>
+            </div>
+            <!-- News Item 2 -->
+            <div class="news-card">
+                <div class="news-img" style="background-image: url('https://via.placeholder.com/400x200/ffde00/000000?text=CODM+Season');"></div>
+                <div class="news-content">
+                    <span class="tag">CODM</span>
+                    <h3>Season 11: Atomic Agent</h3>
+                    <p>New battle pass, weapons, and the return of Nuketown.</p>
+                    <a href="#">Read More</a>
+                </div>
+            </div>
+            <!-- News Item 3 -->
+            <div class="news-card">
+                <div class="news-img" style="background-image: url('https://via.placeholder.com/400x200/333333/ffffff?text=Esports');"></div>
+                <div class="news-content">
+                    <span class="tag">Esports</span>
+                    <h3>MLBB World Championship</h3>
+                    <p>The M5 tournament dates have been officially announced.</p>
+                    <a href="#">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2023 GamerHub. All rights reserved.</p>
+            <p class="credit">Developed by Cassandra Tereza S. Fernandez</p>
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-discord"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
